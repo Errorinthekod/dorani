@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    {% for f in film %}
+    <h1>{{f.name}}</h1>
+    <p>{{ f.description }}</p>
+    <br>
+    <p>{{ f.country }}</p>
+    <p>{{ f.producer }}</p>
+
+    {{ f.genre_id.name }}
+
+    {% endfor %}
+
+}
+</body>
+</html>
