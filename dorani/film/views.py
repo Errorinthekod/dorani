@@ -25,6 +25,9 @@ def film_filter_view(request):
                   context=data)
 
 
+
+
+
 def genre_view():
     pass
 # git pull origin master

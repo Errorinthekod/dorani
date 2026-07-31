@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <!--[if IE 7]>
 <html class="ie ie7 no-js" lang="en-US">
@@ -25,8 +26,8 @@
 	<meta name="format-detection" content="telephone-no">
 
 	<!-- CSS files -->
-	<link rel="stylesheet" href="css/plugins.css">
-	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="{% static 'css/plugins.css' %}">
+	<link rel="stylesheet" href="{% static 'css/style.css' %}">
 
 </head>
 <body>
@@ -295,7 +296,7 @@
 					</div>
 				</div>
 				<div class="movie-item-style-2 userrate">
-					<img src="images/uploads/mv2.jpg" alt="">
+					<img src="{% static 'images/uploads/mv2.jpg' %}" alt="">
 					<div class="mv-item-infor">
 						<h6><a href="#">into the wild <span>(2014)</span></a></h6>
 						<p class="time sm-text">your rate:</p>
@@ -389,10 +390,10 @@
 </footer>
 <!-- end of footer section-->
 
-<script src="js/jquery.js"></script>
-<script src="js/plugins.js"></script>
-<script src="js/plugins2.js"></script>
-<script src="js/custom.js"></script>
+<script src="{% static 'js/jquery.js' %}"></script>
+<script src="{% static 'js/plugins.js' %}"></script>
+<script src="{% static 'js/plugins2.js' %}"></script>
+<script src="{% static 'js/custom.js' %}"></script>
 </body>
 
 <!-- userrate14:04-->
