@@ -20,6 +20,9 @@ def film_view(request):
     return render(request, "aquery.html",
                              context = data)
 
+
+
+
 def film_filter_view(request):
     queryset = Film.objects.filter(country = "Южная Корея")
 
@@ -31,3 +34,24 @@ def film_filter_view(request):
 def ganre_view(request):
     queryset = Genre.objects.all()
     data = {"genre"}
+
+def celebritygrid(request):
+
+    return render(request,
+                                        "celebritygrid02.html",
+                            context=None)
+
+
+
+def movielist(request):
+
+    return render(request,
+                                        "movielist.html",
+                            context=None)
+
+
+def moviegrid(request):
+
+    return render(request,
+                  "moviegrid.html",
+                            context=None)
